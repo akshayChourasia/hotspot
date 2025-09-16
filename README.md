@@ -1,12 +1,48 @@
-# React + Vite
+# 🔥 React Hotspot POC
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A **Proof of Concept (POC)** React app that lets you:  
+- Upload multiple images  
+- Add clickable **hotspots** on each image  
+- Write, edit, and delete **comments** for hotspots  
+- Scale hotspot positions **responsively**  
+- Walk through hotspots with a **guided tour mode**  
+- Save everything in **localStorage**  
 
-Currently, two official plugins are available:
+Built with **React + Vite + TailwindCSS + Framer Motion**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## 🚀 Features
+- ✅ Upload multiple images  
+- ✅ Click anywhere to add hotspots  
+- ✅ Per-hotspot comment editor (Add / Edit / Remove)  
+- ✅ Data persists locally in browser storage  
+- ✅ Guided tour mode with **Prev / Next** navigation  
+- ✅ Fully responsive (hotspot positions stored in %)  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tech Stack
+- [React](https://react.dev/) – UI  
+- [Vite](https://vitejs.dev/) – Fast bundler  
+- [TailwindCSS](https://tailwindcss.com/) – Styling  
+- [Framer Motion](https://www.framer.com/motion/) – Animations  
+- [LocalStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage) – Persistence  
+
+---
+
+## 📦 Getting Started
+
+### 1️⃣ Clone the repo
+```bash
+git clone https://github.com/<your-username>/hotspot-poc.git
+cd hotspot-poc
+
+
+npm install
+npm run dev
+Now open http://localhost:5173 🎉
+
+👨‍💻 Author
+
+Made with ❤️ by Akshay
